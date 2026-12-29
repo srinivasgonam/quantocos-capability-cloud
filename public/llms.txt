@@ -1,0 +1,114 @@
+# Quantocos
+
+> Why hire when you can rent the capability? Quantocos Global Systems LLP runs GC³ (Global Cloud Capability Center) from Hyderabad, India. Businesses rent a managed team with one lead, priced per brand per month. AI does the preparation; people make and approve the work.
+
+## GC³ pods (priced per brand per month; terms of 3, 6 or 12 months; portal included; prices are on the GC³ page)
+- Every pod is a 3-person team with one lead and 120 credits a month.
+- Creative pod: For brands that publish every week.
+- Digital pod: For websites, campaigns and funnels.
+- Interactive pod: For experiences people can try for themselves.
+- Strategy pod: For research, positioning and launch plans.
+- Automation pod: For work that should stop being done by hand.
+- Starter package: 1 of any pod, 3 people, 120 credits a month.
+- Growth package: 2 of any pod, 6 people, 240 credits a month.
+- Premium package: 3 of any pod, 9 people, 360 credits a month.
+- [Rate card](https://quantocos.com/gc3/rate-card/): every typical request with its price in credits and delivery time.
+- [Pilot](https://quantocos.com/gc3/pilot/): one month, one pilot per client. One specialist, supported by AI, no team lead, 60 credits.
+
+## Typical requests
+- Logo suite: 17 credits · 3 working days
+- Full brand identity: 28 credits · 5 working days
+- Brand guidelines: 22 credits · 4 working days
+- Carousel, five slides: 4 credits · 1 working day
+- Batch of five social posts: 6 credits · 1 working day
+- Motion graphic, 15 seconds: 8 credits · 2 working days
+- Presentation deck: 11 credits · 2 working days
+- One-page sell sheet: 4 credits · 1 working day
+- Landing page, design and build: 17 credits · 3 working days
+- Five-page WordPress website: 17 credits · 3 working days
+- Website with motion: 28 credits · 5 working days
+- CMS setup or migration: 11 credits · 2 working days
+- Technical SEO audit: 8 credits · 2 working days
+- Article, 1,500 words: 4 credits · 1 working day
+- Ad set, ten variants: 8 credits · 2 working days
+- Email sequence, five emails: 7 credits · 2 working days
+- Interactive concept: 28 credits · 5 working days
+- Motion prototype: 11 credits · 2 working days
+- AR filter: 28 credits · 5 working days
+- Usability testing: 8 credits · 2 working days
+- UX audit: 8 credits · 2 working days
+- Process mapping: 8 credits · 2 working days
+- Workflow build: 14 credits · 3 working days
+- System integration: 11 credits · 2 working days
+- Custom agent or assistant: 17 credits · 3 working days
+- Dashboard or report: 11 credits · 2 working days
+- Process documentation: 4 credits · 1 working day
+- Brand audit: 11 credits · 2 working days
+- Market research: 21 credits · 4 working days
+- Discovery workshops: 14 credits · 3 working days
+- Strategy document: 17 credits · 3 working days
+- Campaign concept: 17 credits · 3 working days
+- Keyword research: 6 credits · 1 working day
+- Whitepaper: 17 credits · 3 working days
+- Board deck: 11 credits · 2 working days
+- Packaging design, one product: 17 credits · 3 working days
+- Case study: 6 credits · 1 working day
+- Infographic: 6 credits · 1 working day
+- 30-day content calendar: 7 credits · 2 working days
+- Speed and technical SEO fixes: 6 credits · 1 working day
+- Campaign key visual: 8 credits · 2 working days
+- Sales deck: 14 credits · 3 working days
+
+## Use cases (worked examples, not client stories)
+- [A consumer brand with a launch every month](https://quantocos.com/insights/use-cases/#monthly-launches): One approved direction, a month of content and packaging that match, and one person to call. 46 credits.
+- [A manufacturer whose website brings no inquiries](https://quantocos.com/insights/use-cases/#website-that-gets-found): A site your team can edit, pages that answer buyers’ questions and a follow-up for each inquiry. 42 credits.
+- [A product team with an idea it cannot yet show](https://quantocos.com/insights/use-cases/#test-before-you-build): A working prototype, a list of what confused people and a clear decision: build, change or stop. 47 credits.
+- [A company entering a new market](https://quantocos.com/insights/use-cases/#enter-a-new-market): A decision the board can approve, and a launch plan with the first requests ready to raise. 80 credits.
+- [An operations team that copies data all day](https://quantocos.com/insights/use-cases/#reports-and-handovers): Data entered once, a report that updates itself and written steps your team can follow. 48 credits.
+
+## Capabilities
+- [Creative](https://quantocos.com/capabilities/creative/): For brands that publish every week. A lead holds the brand, and specialists make the pieces.
+- [Digital](https://quantocos.com/capabilities/digital/): For websites, search, campaigns and email, planned together so each one feeds the next.
+- [Interactive](https://quantocos.com/capabilities/interactive/): For prototypes, interactive pages and AR, tested with people before you spend on the full build.
+- [Strategy](https://quantocos.com/capabilities/strategy/): For research, positioning and launch plans that tell your team where to compete next.
+- [Automation](https://quantocos.com/capabilities/automation/): For work that should stop being done by hand. Repeated steps move to workflows and integrations, and people keep the decisions that matter.
+
+## Solutions
+- [Global capability center](https://quantocos.com/solutions/global-capability-centers/): Your own offshore team, set up in seven working days and run by us.
+- [Always-on content](https://quantocos.com/solutions/always-on-content/): Social, video and campaign content every week, from one brief and one lead.
+- [Brand & website launch](https://quantocos.com/solutions/brand-and-website-launch/): Identity, guidelines, website and sales deck from a single team.
+- [Search & demand](https://quantocos.com/solutions/search-and-demand/): Technical SEO, articles, ads and email working from one plan.
+- [Workflow automation](https://quantocos.com/solutions/workflow-automation/): Repeated steps moved to systems. Decisions stay with your people.
+- [Capacity for agencies](https://quantocos.com/solutions/agency-capacity/): A production team behind your agency, working under your brand.
+
+## Industries
+- [Manufacturing](https://quantocos.com/industries/manufacturing/): Product pages, datasheets and sales material that explain what you make, kept current by one team.
+- [Healthcare & life sciences](https://quantocos.com/industries/healthcare/): Clear websites, patient information and content that your own experts sign off.
+- [Banking & financial services](https://quantocos.com/industries/financial-services/): Plain-language content, landing pages and reporting that move through your approval process.
+- [Retail & consumer](https://quantocos.com/industries/retail/): Campaigns, packaging and social content produced every week, for every launch.
+- [Transport & logistics](https://quantocos.com/industries/logistics/): Sales decks, service pages and automated paperwork for companies that move goods.
+- [Energy & utilities](https://quantocos.com/industries/energy/): Project communication, reports and digital services that people can follow.
+
+## Products (coming soon, not on sale)
+- [PRISM](https://quantocos.com/products/prism/): Your marketing, sales and creative work in one desktop suite, with one login.
+- [OASIS](https://quantocos.com/products/oasis/): The lighter edition of PRISM, in your browser. Same files, same account.
+- [APRIL](https://quantocos.com/products/april/): An AI assistant for the whole company. It plans a task, does the steps and asks before anything important.
+- [FRIDAY](https://quantocos.com/products/friday/): An AI assistant for each person: a morning briefing, quick actions and help while they work.
+- [SIGMA](https://quantocos.com/products/sigma/): One memory for your company, so people and AI stop asking for the same information.
+- [APARA](https://quantocos.com/products/apara/): The cloud that runs the suite: one login, your permissions, your files and the AI models you allow.
+- [SULPHUR](https://quantocos.com/products/sulphur/): Turns company knowledge into small AI models trained for one job.
+- [ARTUS OS](https://quantocos.com/products/artus-os/): An operating system for company computers, with your login, your apps and your security rules built in.
+
+## FAQ
+- What is Quantocos? Quantocos Global Systems LLP is a company in Hyderabad, India. We run GC³, a capability center that gives businesses a managed team for creative, digital, interactive, strategy and automation work.
+- Which countries do you serve? We work with businesses outside India from our base in Hyderabad.
+- What do we get in a pod? A team with one lead, monthly credits and the client portal. Every pod is a 3-person team with 120 credits a month, whichever capability you choose. Two pods make a 6-person team with 240 credits, and three make a 9-person team with 360. There is no license fee and no onboarding fee.
+- Can we build our own pod? Yes. Combine any of the five capabilities: creative, digital, interactive, strategy and automation. Starter is one pod, Growth is two and Premium is three. You still have one lead and one portal.
+- Is it unlimited? No, on purpose. Unlimited usually means a queue you wait in. Your credits are reserved for you, and you see the price of each request in credits before you approve it.
+- Why not hire someone? A hire is one person, and you recruit, train, manage and cover for them. A pod is a team that already works together. A pod gives you a team lead and specialists for the price of one junior in the US.
+- Will the work look AI-generated? It should not. AI handles preparation. A specialist makes the work, and the team lead checks it before it reaches you.
+- How soon can work start? Onboarding takes seven working days. Delivery starts on day eight.
+
+## Contact
+- https://quantocos.com/contact/
+- hello@quantocos.com
