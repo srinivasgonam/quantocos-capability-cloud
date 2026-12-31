@@ -43,6 +43,7 @@
     if (A.btn) A.btn.hidden = false; var c = q('[data-pl-chips]'); if (c) c.hidden = false;
     function make() { A.W = st.clientWidth; A.H = st.clientHeight; st.textContent = ''; build(A.W, A.H); jobs.forEach(function (j) { j(); }); }
     var made = false;
+    r.addEventListener('click', function () { if (!made) { made = true; make(); } }, true);   /* pressed before it was drawn */
     new IntersectionObserver(function (e) { e = e[e.length - 1]; vis = e.isIntersecting; if (vis && !made) { made = true; make(); } if (vis) jobs.forEach(function (j) { j(); }); if (seenF && e.intersectionRatio > .55) { var f = seenF; seenF = null; f(); } }, { threshold: [0, .6], rootMargin: '60px 0px' }).observe(st);
     d.addEventListener('visibilitychange', function () { if (!d.hidden) jobs.forEach(function (j) { j(); }); });
     var wait; w.addEventListener('resize', function () { clearTimeout(wait); wait = setTimeout(function () { if (made && st.clientWidth !== A.W) make(); }, 180); });
